@@ -4,6 +4,16 @@ All notable changes to **ROK Desk** are listed here.
 
 The project follows [Semantic Versioning](https://semver.org/). Desktop installers attach to the matching GitHub [release](https://github.com/ROK-CJAY/ROK-DESK/releases).
 
+## v1.5.2-preview-v15 — 2026-12-07
+
+### Fixed
+
+- Losers players show (L) after their name on every FGC overlay, and a re-import keeps manual Losers ticks.
+- Production follows the start.gg stream set about every 15 seconds, picking the right set for that stream and backing off when start.gg rate-limits it.
+- Sending a set to a stream marks only that stream's card as occupied.
+- Skin and stage downloads follow each asset pack's own file names and skin list, so skins no longer come up blank; downloaded files are checked and kept in an fgc-assets folder in the desktop app's data folder, beside the database.
+- Best-of is never reset by an import: a best-of saved by Tournament control wins, otherwise the set keeps its value, and a new set carries over the previous set's best-of.
+
 ## v1.5.2-preview-v14 — 2026-11-07
 
 ### Fixed
